@@ -5,10 +5,13 @@ This repo contains codes to construct genome graphs and analyse its structure in
 For for information, please read the [research article here](https://doi.org/10.1093/nargab/lqaf121)
 
 <br>
+
+**Installation Guidelines and Quick Start**
+<br>
 Kindly execute the steps linearly and conserve the directory format. <br>
 *Tested on Linux/Unix machines*
 
-<br>
+<br><br>
 
 **Creating and activating the conda environnment**
 
