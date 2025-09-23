@@ -6,8 +6,8 @@ For for information, please read the [research article here](https://doi.org/10.
 
 <br>
 
-**Installation Guidelines and Quick Start**
-<br>
+<h2>Installation Guidelines and Quick Start<h2>
+<br><br>
 Kindly execute the steps linearly and conserve the directory format. <br>
 *Tested on Linux/Unix machines*
 
