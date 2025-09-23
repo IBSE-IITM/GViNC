@@ -1,6 +1,10 @@
 <h1>Framework for Genome graph Visualisation, Navigation and Comparison</h1>
 
 This repo contains codes to construct genome graphs and analyse its structure in-depth. The framework enables researchers to represent, navigate, visualise, and compare the structural complexities of genome graphs <br>
+
+For for information, please read the [research article here](https://doi.org/10.1093/nargab/lqaf121)
+
+<br>
 Kindly execute the steps linearly and conserve the directory format. <br>
 *Tested on Linux/Unix machines*
 
