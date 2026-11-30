@@ -1,3 +1,5 @@
+[![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/gvinc/)
+
 <h1>Framework for Genome graph Visualisation, Navigation and Comparison</h1>
 
 This repo contains codes to construct genome graphs and analyse its structure in-depth. The framework enables researchers to represent, navigate, visualise, and compare the structural complexities of genome graphs <br>
@@ -129,3 +131,10 @@ snakemake -R --until visualise_genome_graph_metrics collate_files
 17) ```datasets/genome_graph_visualisation/complete_genome_graph_visualisation.png``` : A single figure depicting the entire genome graph with all the chromosomes.
 
 <br> <br>
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/gvinc](https://ramanlab.github.io/software/gvinc/): an overview, how others have used it, and related publications
+- **Archived release (Zenodo):** https://doi.org/10.5281/zenodo.15702947
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
+
