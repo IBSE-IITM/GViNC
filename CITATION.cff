@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "GViNC"
+type: software
+abstract: "Visualise, navigate and quantitatively compare large genome graphs, pinpointing the regions of the genome where human populations differ most."
+authors:
+  - given-names: "Venkatesh"
+    family-names: "Kamaraj"
+  - given-names: "Ayam"
+    family-names: "Gupta"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Manikandan"
+    family-names: "Narayanan"
+  - given-names: "Himanshu"
+    family-names: "Sinha"
+repository-code: "https://github.com/IBSE-IITM/GViNC"
+url: "https://ramanlab.github.io/software/gvinc/"
+license: GPL-3.0
+preferred-citation:
+  type: article
+  title: "GViNC: an innovative framework for genome graph comparison reveals hidden patterns in the genetic diversity of human populations"
+  authors:
+    - given-names: "Venkatesh"
+      family-names: "Kamaraj"
+    - given-names: "Ayam"
+      family-names: "Gupta"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Manikandan"
+      family-names: "Narayanan"
+    - given-names: "Himanshu"
+      family-names: "Sinha"
+  journal: "Nucleic Acids Research: Genomics and Bioinformatics"
+  year: 2025
+  volume: "7"
+  start: "lqaf121"
+  doi: "10.1093/nargab/lqaf121"
+
